@@ -1,24 +1,23 @@
-# Sabarinath B - Personal Portfolio
+# Sabarinath B — portfolio
 
-### Project Overview
-A clean, minimal, and responsive personal portfolio website designed to present my academic achievements, software projects, and published research. This acts as both a digital resume and a showcase of my technical skills in web development and data science. :)
+Live at [sabarinathb362.github.io](https://sabarinathb362.github.io).
 
-### Setup Instructions
-Setting up this project is simple as it requires no external frameworks.
-1. Download the ZIP or clone this repository to your local computer using Git:
-   ```bash
-   git clone https://github.com/sabarinathb362/sabarinathb362.github.io.git
-   ```
-2. Ensure all the source code files (`index.html`, `style.css`, `profile.png`, and `sabarinath_b_resume.pdf`) remain together in exactly the same root folder.
+The hero is a small floating piece of Kuttanad built in three.js: a laterite base, a backwater, a bund of coconut palms, a kettuvallam and a cheena vala. Drag it and throw it; it keeps spinning on its own momentum, the palm crowns lag behind their trunks on springs, the houseboat rolls with the turn and the water gets choppier the faster it goes. Scrolling also nudges the spin.
 
-### How to Run the Project
-* **Method 1 (Locally):** Simply double-click the `index.html` file to open it in any web browser. The website will run instantly!
-* **Method 2 (Live Server):** If you use an IDE like VS Code, you can right-click the file and use a basic "Live Server" extension.
-* **Method 3 (Live Demo):** The website is hosted via GitHub Pages and can be viewed live at [https://sabarinathb362.github.io](https://sabarinathb362.github.io).
+## Stack
 
-### Contact & Links
-* LinkedIn: [Sabarinath B](https://www.linkedin.com/in/sabarinath-b-277a27197/)
-* GitHub Repository URL: [[https://github.com/sabarinathb362](https://github.com/sabarinathb362/sabarinathb362.github.io)]
+- **Next.js** (static export) for the page
+- **three.js** for the island
+- **Lenis** for smooth scrolling, driven from GSAP's ticker
+- **GSAP + ScrollTrigger** for the hero camera pull-back and section entrances
+- **anime.js** for the counting figures
+- **Motion** for the hide-on-scroll navigation
 
----
-*Designed & Built by Sabarinath B*
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+`npm run build` writes the static site to `out/`. Pushing to `main` deploys it through GitHub Actions (`.github/workflows/deploy.yml`); in the repo's Settings → Pages, set Source to **GitHub Actions**.
